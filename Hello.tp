@@ -5,3 +5,7 @@ VERSION = "0.0.1";
 function hello(): void {
     println("Hello World!");
 }
+
+function then(): void {
+    println("这个是main");
+}
