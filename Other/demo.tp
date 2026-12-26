@@ -1,0 +1,7 @@
+namespace Hello\Other;
+
+class Demo {
+    public function sayHello(): void {
+        println("Hello from Demo!");
+    }
+}
